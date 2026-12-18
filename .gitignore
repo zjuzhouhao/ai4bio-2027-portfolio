@@ -1,0 +1,17 @@
+
+# >>> AI4Bio Large Data & Model Weights Guard >>>
+*.h5ad
+*.h5
+*.zarr/
+*.zarr.zip
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar.gz
+*.zip
+notebooks/data/
+evidence-portfolio/raw_weights/
+.DS_Store
+# <<< AI4Bio Large Data & Model Weights Guard <<<
+
